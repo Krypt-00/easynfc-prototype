@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1b2435;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+#title-login {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.login-div {
+    background-color: #273040;
+    width: 420px;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.login-div h2 {
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.login-div .input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: #1e2533;
+    border: 1.5px solid rgba(255, 255, 255, 0.15);
+    border-radius: 40px;
+    font-size: 16px;
+    color: white;
+    padding: 0 45px 0 20px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.input-box input:focus {
+    border-color: #4fbcff;
+    outline: none;
+    background-color: #222b3a;
+}
+
+.input-box input::placeholder {
+    color: #ccc;
+}
+
+.input-box i {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #ccc;
+    transition: color 0.3s;
+}
+
+.input-box input:focus + i {
+    color: #4fbcff;
+}
+
+.btn {
+  margin-top: 15px; /* Más separación del botón respecto a los inputs */
+  margin-bottom: 2px;
+}
+
+.btn {
+  width: 100%;
+  height: 45px;
+  border: none;
+  outline: none;
+  background: #33b5ff;
+  color: #0f1a2d;
+  font-weight: bold;
+  border-radius: 40px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+
+  box-shadow: 0 4px 15px rgba(51, 181, 255, 0.4);
+}
+
+.btn:hover {
+  background: #1aa3ff;
+
+  /* Más sombra al pasar el mouse */
+  box-shadow: 0 6px 20px rgba(51, 181, 255, 0.6);
+  transform: translateY(-2px);
+}
+
+
+/* Estilo del texto 'EasyNFC' debajo */
+.easynfc-label {
+  color: #bfc5d2; /* Gris como los placeholders */
+  font-size: 14px; /* Más chico que el texto de los inputs */
+  text-align: center;
+  margin-top: 2px;
+}
+
+
+@media (max-width: 480px) {
+    .login-div {
+        width: 90%;
+        padding: 25px 20px;
+    }
+
+    #title-login {
+        font-size: 28px;
+    }
+
+    .login-div h2 {
+        font-size: 18px;
+    }
+
+    .input-box input {
+        font-size: 14px;
+        padding: 0 40px 0 15px;
+    }
+
+    .input-box i {
+        font-size: 16px;
+        right: 15px;
+    }
+
+    .login-div .btn {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu&display=swap" rel="stylesheet">
+    <title>EasyNFC - Login</title>
+</head>
+<body>
+    <main> 
+        <div class="login-div">
+            <h2>Iniciar Sesión</h2>
+
+            <div class="input-box">
+                <input type="text" name="nfc" required id="nfc" placeholder="Código NFC" />
+                <i class="fas fa-user"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" name="password" required id="password" placeholder="Contraseña" />
+                <i class="fas fa-lock"></i>
+            </div>
+
+            <button class="btn" type="submit">Ingresar</button>
+
+            <p class="easynfc-label">EasyNFC</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html> 
